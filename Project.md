@@ -1,5 +1,3 @@
-# Project
-
 Title of our project, 'Foodphilia', is a combination of 'food' and 'philia', which means crazy fan of food! Under this name, food and restaurant are the core element in our project.
 
 ## Problem Statement
