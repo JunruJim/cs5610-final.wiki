@@ -79,11 +79,13 @@
 7. A domain object related to another domain object, e.g., add a song to a playlist, an orderthat contains several products, a recipe that contains several ingredients, etc.
 
    (1) Adding a review to a restaurant.
+   ![rst-page](https://i.imgur.com/SvcLi2G.jpg)
 
-8. An admin creates a user
-
+8. An admin creates a user (click the plus button and redirect to register page)
+   ![admin-create](https://i.imgur.com/jQlWNSl.png)
 9. An admin lists all users
-   ![admin](https://preview.ibb.co/m118yc/admin.jpg)
+   ![admin-list](https://preview.ibb.co/m118yc/admin.jpg)
 10. An admin edits/updates a particular user
-
-11. An admin removes a user
+   ![admin-update](https://i.imgur.com/EiV7WXl.jpg)
+11. An admin removes a user (same with 10)
+   ![admin-delete](https://i.imgur.com/EiV7WXl.jpg)
