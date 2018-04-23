@@ -1,4 +1,4 @@
-**Note that the 'Design' page covers all contents of the current page.**
+**Note that the 'Testing' page covers all contents of the current page.**
 
 1. Start creating the data models and services to interact with your API. Create client (and/or
    server) side services that can
