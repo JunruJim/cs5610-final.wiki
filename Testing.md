@@ -3,7 +3,7 @@
    (1) A restaurant owner create an restaurant and a customer can leave review on the restaurant page. All users can see the reviews.
 
    ​![rest-list](https://preview.ibb.co/fKHsPH/rst_list.jpg)
-   ![rest-list](https://preview.ibb.co/hqsWJc/new_rst.jpg)
+   ![rest-new](https://preview.ibb.co/hqsWJc/new_rst.jpg)
    ![rst-edit](https://preview.ibb.co/c6vU4H/edit_rst.jpg)
    ![rst-page2](https://preview.ibb.co/h1Kdyc/rst_page2.jpg)
 
@@ -47,7 +47,6 @@
    (1) A restaurant owner views all restaurant created by him/her.
 
    ​​![rest-list](https://preview.ibb.co/fKHsPH/rst_list.jpg)
-   ![rest-list](https://preview.ibb.co/hqsWJc/new_rst.jpg)
 
    (2) A user views all reviews created by him/her.
 
@@ -55,40 +54,36 @@
 
 5. A user views all other users related to the user, e.g., a fan sees all their favorite football(soccer) players in their profile page, a social network user sees all other users they are following and sees users that are following them, etc.
 
-   (1)
+   (1) A user can see other user's comment under a blog.
+
+   ![blog-comment](https://preview.ibb.co/knsyyc/social_network_comment.jpg)
 
 6. A user related to a domain object, e.g., a user bookmarks their favorite book, a usercreates a playlist, a buyer buys a product
 
    (1) A owner create a restaurant.
 
-   ​
+   ​![rest-new](https://preview.ibb.co/hqsWJc/new_rst.jpg)
 
-   (2) A customer create a review (can upload image).
+   (2) A customer create a review.
 
-   ​
+   ​![review-new](https://preview.ibb.co/e368yc/review_new.jpg)
 
    (3) A support stuff create a faq.
 
-   ​
+   ​![faq-page](https://preview.ibb.co/jGxqdc/faq_page.jpg)
 
    (4) A professional blogger create a blog (can upload image).
 
-   ![](/Users/junru/Projects/WebDev/final/github_wiki/6.4.1.png)
-
-   ![](/Users/junru/Projects/WebDev/final/github_wiki/6.4.2.png)
-
-   ![](/Users/junru/Projects/WebDev/final/github_wiki/6.4.3.png)
+   ![blog-edit](https://preview.ibb.co/doLU4H/blog_edit.jpg)
 
 7. A domain object related to another domain object, e.g., add a song to a playlist, an orderthat contains several products, a recipe that contains several ingredients, etc.
 
    (1) Adding a review to a restaurant.
 
-   ​
-
 8. An admin creates a user
 
 9. An admin lists all users
-
+   ![admin](https://preview.ibb.co/m118yc/admin.jpg)
 10. An admin edits/updates a particular user
 
 11. An admin removes a user
