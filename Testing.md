@@ -1,3 +1,7 @@
+**Home Page**
+
+![home-page](https://preview.ibb.co/b7cWmx/home_page.jpg)
+
 1. A user related to another user, e.g., a fan follows their favorite cricket player, a managergives an employee a raise, an airbnb guest leaves a message for their host, etc.
 
    (1) A restaurant owner create an restaurant and a customer can leave review on the restaurant page. All users can see the reviews.
