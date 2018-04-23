@@ -2,19 +2,22 @@
 
    (1) A restaurant owner create an restaurant and a customer can leave review on the restaurant page. All users can see the reviews.
 
-   ​
+   ​![rest-list](https://preview.ibb.co/fKHsPH/rst_list.jpg)
+   ![rest-list](https://preview.ibb.co/hqsWJc/new_rst.jpg)
+   ![rst-edit](https://preview.ibb.co/c6vU4H/edit_rst.jpg)
+   ![rst-page2](https://preview.ibb.co/h1Kdyc/rst_page2.jpg)
 
    (2) A professional blogger can create a food blog and other users can see the blog. 
 
-   ​
+   ![blog-page](https://preview.ibb.co/b3xnrx/blog_page.jpg)
 
    (3) Users can leave reviews under a blog. All users can see the reviews.
 
-   ​
+   ​![blog-comment](https://preview.ibb.co/knsyyc/social_network_comment.jpg)
 
    (4) Support stuffs and other users can create faq and answer or add follow-up questions under a faq. All users can see added faq and follow-up questions.
 
-   ​
+   ​![faq-page](https://preview.ibb.co/jGxqdc/faq_page.jpg)
 
 2. A user searches for list of domain objects that match a criteria, e.g., search for movieswith a title, search for events around boston, search for restaurants near me, etc.
 
