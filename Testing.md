@@ -18,25 +18,28 @@
    (4) Support stuffs and other users can create faq and answer or add follow-up questions under a faq. All users can see added faq and follow-up questions.
 
    ​![faq-page](https://preview.ibb.co/jGxqdc/faq_page.jpg)
+   ![fas-list](https://preview.ibb.co/jcT5dc/faq_list.jpg)
 
-2. A user searches for list of domain objects that match a criteria, e.g., search for movieswith a title, search for events around boston, search for restaurants near me, etc.
+2. A user searches for list of domain objects that match a criteria, e.g., search for events around Seattle, search for restaurants near me, etc.
 
    (1) A user can search restaurants near themselves by categories, restaurant names or locations.
-
+   ![search-cate](https://preview.ibb.co/bTh1jH/search.jpg)
+   ![search-location](https://preview.ibb.co/mhikBx/search_location.jpg)
+   ![search-name](https://preview.ibb.co/eN5yWx/search_title.jpg)
    ​
 
 3. A user views details of a particular domain object listed in the search results, e.g., clicking on a particular movie displays more details of the movie, clicking on a particularrestaurant displays more details for that restaurant, etc.
 
    (1) Clicking on a restaurant and then show details.
-
+   ![rst-page](https://preview.ibb.co/dEHsPH/rst_page.jpg)
    ​
 
    (2) Clicking on a faq and then show details.
-
+   ​![faq-page](https://preview.ibb.co/jGxqdc/faq_page.jpg)
    ​
 
    (3) Clicking on a professional blog and then show details.
-
+   ![blog-page](https://preview.ibb.co/b3xnrx/blog_page.jpg)
    ​
 
 4. A user views all domain objects related to the user, e.g., a critic sees all their moviereviews listed in their profile page, a buyer sees all orders and/or items listed in theirprofile page, etc.
