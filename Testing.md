@@ -46,11 +46,12 @@
 
    (1) A restaurant owner views all restaurant created by him/her.
 
-   ​
+   ​​![rest-list](https://preview.ibb.co/fKHsPH/rst_list.jpg)
+   ![rest-list](https://preview.ibb.co/hqsWJc/new_rst.jpg)
 
    (2) A user views all reviews created by him/her.
 
-   ​
+   ​![review-list](https://preview.ibb.co/k0dkBx/review_list.jpg)
 
 5. A user views all other users related to the user, e.g., a fan sees all their favorite football(soccer) players in their profile page, a social network user sees all other users they are following and sees users that are following them, etc.
 
